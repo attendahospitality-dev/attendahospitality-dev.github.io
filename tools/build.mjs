@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SITE = 'https://attendahospitality.com'
 const EMAIL = 'info@attendahospitality.com'
+const LINKEDIN = 'https://www.linkedin.com/company/attenda-hospitality/'
 const UPDATED = '2026-12-28'
 const IMG = JSON.parse(readFileSync(join(ROOT, 'tools/data/images.json'), 'utf8'))
 const M = JSON.parse(readFileSync(join(ROOT, 'tools/data/market.json'), 'utf8'))
@@ -113,7 +114,7 @@ ${body}
 </div>
 <div>
 <h2>Contact</h2>
-<ul><li><a href="${mailto('Enquiry from the website')}">${EMAIL}</a></li><li class="soft">${LOCATION}</li></ul>
+<ul><li><a href="${mailto('Enquiry from the website')}">${EMAIL}</a></li><li><a href="${LINKEDIN}">Attenda on LinkedIn</a></li><li class="soft">${LOCATION}</li></ul>
 </div>
 </div>
 <div class="footer-base">
@@ -341,6 +342,7 @@ const contact = `<section class="band" id="contact" aria-labelledby="contact-h">
 <h2 id="contact-h">Tell us about your property</h2>
 <p>Write to us with a few lines about your home and what you would like help with. We reply by email, and we are happy to arrange a call.</p>
 <p><a class="email-link" href="${mailto('My property: enquiry from the website')}">${EMAIL}</a></p>
+<p><a href="${LINKEDIN}">Attenda on LinkedIn</a></p>
 <p>${LOCATION}</p>
 </div>
 <div class="contact-card">
